@@ -1,0 +1,13 @@
+# Never commit credentials
+.env.json
+
+# Source data (download from UCI Bank Marketing; see README)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# CatBoost training logs
+catboost_info/
